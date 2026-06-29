@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+
+temp.jpg
+test.jpg
+
+car_damage_model.h5
+yolov8n.pt
+.vscode/
