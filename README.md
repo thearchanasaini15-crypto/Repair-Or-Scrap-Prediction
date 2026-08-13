@@ -1,4 +1,4 @@
-# Repair-or-Scrap Prediction System
+# AI-Vehicle-Inspection-Assistant
 
 An AI-powered vehicle damage assessment system built using TensorFlow and Streamlit.
 
